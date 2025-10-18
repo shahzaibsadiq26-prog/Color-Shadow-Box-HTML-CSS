@@ -1,0 +1,225 @@
+table {
+    width: 1000px;
+    height: 500px;
+    text-align: center;
+    font-family: sans-serif;
+ 
+
+}
+
+td{
+    color: white;
+}
+
+.s-1r {
+    background-color: #F08080;
+}
+
+.s-2r {
+    background-color: #FA8072;
+}
+
+.s-3r {
+    background-color: #DC143C;
+}
+
+.s-4r {
+    background-color: #B22222;
+}
+
+.s-5r {
+    background-color: #CD5C5C;
+}
+
+.s-6r {
+    background-color: #FF6347;
+}
+
+.s-7r {
+    background-color: #8B0000;
+}
+
+.s-8r {
+    background-color: #BC8F8F;
+}
+
+.s-9r {
+    background-color: #FFA07A;
+}
+
+.s-10r {
+    background-color: #800000;
+}
+
+.s-1g {
+    background-color: #90EE90;
+}
+
+.s-2g {
+    background-color: #32CD32;
+}
+
+.s-3g {
+    background-color: #228B22;
+}
+
+.s-4g {
+    background-color: #556B2F;
+}
+
+.s-5g {
+    background-color: #2E8B57;
+}
+
+.s-6g {
+    background-color: #66CDAA;
+}
+
+.s-7g {
+    background-color: #98FB98;
+}
+
+.s-8g {
+    background-color: #00FF7F;
+}
+
+.s-9g {
+    background-color: #808000;
+}
+
+.s-10g {
+    background-color: #006400;
+}
+
+.s-1b {
+    background-color: #87CEEB;
+}
+
+.s-2b {
+    background-color: #00BFFF;
+}
+
+.s-3b {
+    background-color: #1E90FF;
+}
+
+.s-4b {
+    background-color: #4169E1;
+}
+
+.s-5b {
+    background-color: #0000CD;
+}
+
+.s-6b {
+    background-color: #000080;
+}
+
+.s-7b {
+    background-color: #B0C4DE;
+    color: black;
+}
+
+.s-8b {
+    background-color: #4682B4;
+}
+
+.s-9b {
+    background-color: #6495ED;
+}
+
+.s-10b {
+    background-color: #367588;
+}
+
+.s-1w {
+    background-color: #FFFAFA;
+    color: black;
+}
+
+.s-2w {
+    background-color: #FFFFF0;
+    color: black;
+}
+
+.s-3w {
+    background-color: #FFFAF0;
+    color: black;
+}
+
+.s-4w {
+    background-color: #F8F8FF;
+    color: black;
+}
+
+.s-5w {
+    background-color: #F5F5F5;
+    color: black;
+}
+
+.s-6w {
+    background-color: #FFF5EE;
+    color: black;
+}
+
+.s-7w {
+    background-color: #FAEBD7;
+    color: black;
+}
+
+.s-8w {
+    background-color: #FAF0E6;
+    color: black;
+}
+
+.s-9w {
+    background-color: #F0FFFF;
+    color: black;
+}
+
+.s-10w {
+    background-color: #FDF5E6;
+    color: black;
+}
+
+.s-1bl {
+    background-color: #343434;
+}
+
+.s-2bl {
+    background-color: #36454F;
+}
+
+.s-3bl {
+    background-color: #353839;
+}
+
+.s-4bl {
+    background-color: #696969;
+}
+
+.s-5bl {
+    background-color: #2F4F4F;
+}
+
+.s-6bl {
+    background-color: #808080;
+    color: black;
+}
+
+.s-7bl {
+    background-color: #778899;
+    color: black;
+}
+
+.s-8bl {
+    background-color: #3B3C36;
+}
+
+.s-9bl {
+    background-color: #414A4C;
+}
+
+.s-10bl {
+    background-color: #000000;
+}
